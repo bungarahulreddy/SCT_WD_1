@@ -1,0 +1,6 @@
+{
+  "name": "Chrono Landing",
+  "description": "Premium glassmorphism SaaS landing page with responsive sticky navigation, dark/light mode toggle, typing effects, active highlights, interactive counters, and custom contact validation. Built for SkillCraft Technology Internship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

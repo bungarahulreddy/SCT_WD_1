@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrono Landing - Premium SaaS Landing Page</title>
+    <!-- Google Fonts Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Floating Background Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Fixed Header / Navigation Bar -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-hourglass-half"></i>
+                </div>
+                <span>Chrono<span>Landing</span></span>
+            </a>
+
+            <!-- Mobile Hamburger Menu Toggle -->
+            <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right Navbar Utilities (Theme Toggle & CTA) -->
+            <div class="nav-utils">
+                <button id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#contact" class="nav-cta">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge">
+                        <span class="badge-dot"></span>
+                        Task 1: Premium Landing Page
+                    </div>
+                    <h1>
+                        Optimize Your SaaS <br>
+                        <span class="gradient-text">Operations with </span> <br>
+                        <span class="typing-effect" id="typing-text"></span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Empower your team with a high-performance productivity workspace. Streamline workflows, analyze real-time execution speeds, and manage timeline resources inside a stunning glassmorphism hub.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Get Started Free</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#features" class="btn btn-secondary">
+                            <i class="fa-solid fa-circle-play"></i>
+                            <span>Explore Features</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Animated Dashboard Mockup/Illustration -->
+                <div class="hero-graphics">
+                    <div class="dashboard-wrapper">
+                        <!-- Custom high-fidelity inline SVG dashboard mock -->
+                        <svg class="dashboard-svg" viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background Panel -->
+                            <rect width="500" height="350" rx="12" fill="rgba(10, 15, 30, 0.6)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+                            <!-- Browser/Mac bar -->
+                            <circle cx="20" cy="18" r="5" fill="#EF4444" />
+                            <circle cx="35" cy="18" r="5" fill="#F59E0B" />
+                            <circle cx="50" cy="18" r="5" fill="#10B981" />
+                            <!-- Navigation panel -->
+                            <line x1="10" y1="35" x2="490" y2="35" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+                            <!-- Sidebar -->
+                            <rect x="10" y="45" width="80" height="295" rx="6" fill="rgba(255,255,255,0.02)" />
+                            <rect x="20" y="55" width="60" height="8" rx="4" fill="rgba(56, 189, 248, 0.4)" />
+                            <rect x="20" y="75" width="50" height="6" rx="3" fill="rgba(255,255,255,0.1)" />
+                            <rect x="20" y="95" width="45" height="6" rx="3" fill="rgba(255,255,255,0.1)" />
+                            <rect x="20" y="115" width="55" height="6" rx="3" fill="rgba(255,255,255,0.1)" />
+                            <!-- Charts -->
+                            <!-- Chart 1: Curved Line Chart -->
+                            <rect x="100" y="45" width="240" height="150" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.05)" />
+                            <text x="115" y="65" font-family="Poppins" font-size="10" fill="rgba(255,255,255,0.6)" font-weight="500">Resource Ingestion</text>
+                            <path d="M 115 150 Q 150 90 190 120 T 270 70 T 325 110" fill="none" stroke="url(#blue-gradient)" stroke-width="3" stroke-linecap="round" />
+                            <!-- Chart Gridlines -->
+                            <line x1="115" y1="160" x2="325" y2="160" stroke="rgba(255,255,255,0.1)" />
+                            <!-- Chart 2: Circular Ring -->
+                            <rect x="350" y="45" width="140" height="150" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.05)" />
+                            <text x="365" y="65" font-family="Poppins" font-size="10" fill="rgba(255,255,255,0.6)" font-weight="500">Workspace Status</text>
+                            <circle cx="420" cy="120" r="35" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="8" />
+                            <circle cx="420" cy="120" r="35" fill="none" stroke="url(#indigo-gradient)" stroke-width="8" stroke-dasharray="220" stroke-dashoffset="60" stroke-linecap="round" />
+                            <!-- List View -->
+                            <rect x="100" y="205" width="390" height="135" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.05)" />
+                            <text x="115" y="225" font-family="Poppins" font-size="10" fill="rgba(255,255,255,0.6)" font-weight="500">Live Server Thread Execution</text>
+                            <!-- List Items -->
+                            <g transform="translate(115, 235)">
+                                <circle cx="5" cy="10" r="4" fill="#38BDF8" />
+                                <rect x="20" y="6" width="180" height="8" rx="4" fill="rgba(255,255,255,0.15)" />
+                                <rect x="310" y="6" width="50" height="8" rx="4" fill="rgba(56, 189, 248, 0.2)" />
+                            </g>
+                            <g transform="translate(115, 265)">
+                                <circle cx="5" cy="10" r="4" fill="#6366F1" />
+                                <rect x="20" y="6" width="140" height="8" rx="4" fill="rgba(255,255,255,0.1)" />
+                                <rect x="310" y="6" width="50" height="8" rx="4" fill="rgba(99, 102, 241, 0.2)" />
+                            </g>
+                            <g transform="translate(115, 295)">
+                                <circle cx="5" cy="10" r="4" fill="#10B981" />
+                                <rect x="20" y="6" width="220" height="8" rx="4" fill="rgba(255,255,255,0.1)" />
+                                <rect x="310" y="6" width="50" height="8" rx="4" fill="rgba(16, 185, 129, 0.2)" />
+                            </g>
+                            <!-- Gradients Definition -->
+                            <defs>
+                                <linearGradient id="blue-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#38BDF8" />
+                                    <stop offset="100%" stop-color="#22D3EE" />
+                                </linearGradient>
+                                <linearGradient id="indigo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#6366F1" />
+                                    <stop offset="100%" stop-color="#38BDF8" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+
+                        <!-- Floating Widgets -->
+                        <div class="floating-card widget-1 card-hover">
+                            <div class="widget-icon primary-glow">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <div class="widget-info">
+                                <h4>Analytics</h4>
+                                <p>99.8% Speedup</p>
+                            </div>
+                        </div>
+
+                        <div class="floating-card widget-2 card-hover">
+                            <div class="widget-icon secondary-glow">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div class="widget-info">
+                                <h4>Secure Guard</h4>
+                                <p>SSL Authenticated</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Section -->
+        <section id="features" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Core Features</span>
+                    <h2>Engineered for High Performance</h2>
+                    <p>Unlock robust capabilities built on modular layouts, low execution latencies, and modern micro-animations.</p>
+                </div>
+
+                <div class="grid grid-3">
+                    <!-- Card 1 -->
+                    <div class="feature-card reveal card-hover">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3>Lightning Execution</h3>
+                        <p>Perform multi-threaded background actions with speeds exceeding typical hosting containers by over 300%.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="feature-card reveal card-hover" style="transition-delay: 0.1s;">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <h3>Glassmorphic Panel</h3>
+                        <p>Beautiful, eye-safe frosted interface layers that align naturally on any device screen size or dynamic display.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="feature-card reveal card-hover" style="transition-delay: 0.2s;">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <h3>Live Telemetry</h3>
+                        <p>View detailed visual statistics, process queues, and workspace health via direct local analytics integrations.</p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="feature-card reveal card-hover">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <h3>Theme Adaptive</h3>
+                        <p>Switch between light and dark themes smoothly. Colors and contrast values adapt dynamically to your eye health.</p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="feature-card reveal card-hover" style="transition-delay: 0.1s;">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-arrows-spin"></i>
+                        </div>
+                        <h3>Automated Sync</h3>
+                        <p>Synchronize your pipeline files, operational configurations, and custom data states instantaneously.</p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="feature-card reveal card-hover" style="transition-delay: 0.2s;">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-fingerprint"></i>
+                        </div>
+                        <h3>Security Vault</h3>
+                        <p>Secure workspace entries and connection keys with advanced modern client-side cryptographic structures.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section alt-bg">
+            <div class="container grid grid-2">
+                <!-- Textual Side -->
+                <div class="about-content reveal">
+                    <span class="section-tag">About Chrono</span>
+                    <h2>Redefining Workspaces</h2>
+                    <p class="lead">Chrono Landing represents the next evolution of visual design in business operations software. We build elegant and lightning-fast developer components.</p>
+                    <p>Designed with micro-interactions, clean glassmorphic panels, and robust dark layouts, Chrono allows organizations to enjoy state-of-the-art dashboards while eliminating standard clutter.</p>
+                    
+                    <!-- Stats / Counters -->
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="12">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="450">0</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="99">0</div>
+                            <div class="stat-label">Happy Clients %</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Graphic Side -->
+                <div class="about-graphics reveal" style="transition-delay: 0.2s;">
+                    <div class="about-card-wrapper">
+                        <!-- Custom animated About Inline SVG -->
+                        <svg class="about-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background Grid -->
+                            <rect x="10" y="10" width="380" height="380" rx="20" fill="rgba(10, 15, 30, 0.4)" stroke="rgba(255,255,255,0.05)" stroke-width="1.5" />
+                            <g stroke="rgba(255,255,255,0.02)" stroke-width="1">
+                                <line x1="50" y1="10" x2="50" y2="390" />
+                                <line x1="100" y1="10" x2="100" y2="390" />
+                                <line x1="150" y1="10" x2="150" y2="390" />
+                                <line x1="200" y1="10" x2="200" y2="390" />
+                                <line x1="250" y1="10" x2="250" y2="390" />
+                                <line x1="300" y1="10" x2="300" y2="390" />
+                                <line x1="350" y1="10" x2="350" y2="390" />
+                                <line x1="10" y1="50" x2="390" y2="50" />
+                                <line x1="10" y1="100" x2="390" y2="100" />
+                                <line x1="10" y1="150" x2="390" y2="150" />
+                                <line x1="10" y1="200" x2="390" y2="200" />
+                                <line x1="10" y1="250" x2="390" y2="250" />
+                                <line x1="10" y1="300" x2="390" y2="300" />
+                                <line x1="10" y1="350" x2="390" y2="350" />
+                            </g>
+                            <!-- Glass Circle Core -->
+                            <circle cx="200" cy="200" r="90" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+                            <!-- Outer Orbiting ring -->
+                            <circle cx="200" cy="200" r="130" fill="none" stroke="rgba(56, 189, 248, 0.15)" stroke-width="2" stroke-dasharray="10 15" />
+                            <!-- Interactive Center Graph Core -->
+                            <polygon points="200,140 250,170 240,240 160,240 150,170" fill="rgba(99, 102, 241, 0.2)" stroke="#6366F1" stroke-width="2" />
+                            <!-- Data dots -->
+                            <circle cx="200" cy="140" r="5" fill="#38BDF8" />
+                            <circle cx="250" cy="170" r="5" fill="#38BDF8" />
+                            <circle cx="240" cy="240" r="5" fill="#22D3EE" />
+                            <circle cx="160" cy="240" r="5" fill="#22D3EE" />
+                            <circle cx="150" cy="170" r="5" fill="#6366F1" />
+                            
+                            <!-- Floating Data card mock -->
+                            <g transform="translate(40, 280)">
+                                <rect width="130" height="70" rx="10" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                                <text x="15" y="25" font-family="Poppins" font-size="11" fill="rgba(255,255,255,0.8)" font-weight="600">Growth Index</text>
+                                <text x="15" y="48" font-family="Poppins" font-size="16" fill="#38BDF8" font-weight="700">+148%</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Premium Services</span>
+                    <h2>Tailored SaaS Services</h2>
+                    <p>We supply continuous enterprise engineering solutions built with next-gen responsiveness and modular structures.</p>
+                </div>
+
+                <div class="grid grid-3">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal card-hover">
+                        <div class="service-icon secondary-glow">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <h3>Cloud Deployment</h3>
+                        <p>Direct hosting on redundant Edge containers. Instant global scale, full routing flexibility, and automated load balancing.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> Edge API Routing</li>
+                            <li><i class="fa-solid fa-check"></i> Redundant Databases</li>
+                            <li><i class="fa-solid fa-check"></i> 99.99% Guaranteed SLA</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card reveal card-hover" style="transition-delay: 0.1s;">
+                        <div class="service-icon primary-glow">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3>Operation Analytics</h3>
+                        <p>Analyze pipeline speeds, query latencies, workspace capacities, and visual charts directly within our centralized suite.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> Live Stream Queues</li>
+                            <li><i class="fa-solid fa-check"></i> Custom Dashboards</li>
+                            <li><i class="fa-solid fa-check"></i> Telemetry Logs Export</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card reveal card-hover" style="transition-delay: 0.2s;">
+                        <div class="service-icon accent-glow">
+                            <i class="fa-solid fa-user-gear"></i>
+                        </div>
+                        <h3>Custom Engineering</h3>
+                        <p>Integrate our secure core system into your preexisting operational tools with standard web API connection protocols.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> SDK Code Toolkits</li>
+                            <li><i class="fa-solid fa-check"></i> Dedicated Tech Support</li>
+                            <li><i class="fa-solid fa-check"></i> Custom Schema Configs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section alt-bg">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Client Reviews</span>
+                    <h2>Trusted globally by creators</h2>
+                    <p>Read what verified system administrators, SaaS engineers, and project leads have to say about the Chrono Landing.</p>
+                </div>
+
+                <!-- Sliding Testimonial Carousel -->
+                <div class="testimonial-slider reveal">
+                    <div class="testimonial-track" id="testimonial-track">
+                        <!-- Card 1 -->
+                        <div class="testimonial-card glass-panel">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Chrono Landing completely revolutionized how we showcase our internal tools. The glassmorphism aesthetics and performance have been a game-changer for our pitch presentations."</p>
+                            <div class="user-meta">
+                                <div class="avatar-fallback" style="background: linear-gradient(135deg, #38BDF8, #6366F1);">AM</div>
+                                <div class="user-info">
+                                    <h4>Alexander Miller</h4>
+                                    <span>DevOps Engineer, CloudSync</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="testimonial-card glass-panel">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"The responsive fixed navbar and fast-loading SVG diagrams are absolutely brilliant. It looks incredibly professional and clean, fitting our brand identity seamlessly."</p>
+                            <div class="user-meta">
+                                <div class="avatar-fallback" style="background: linear-gradient(135deg, #6366F1, #22D3EE);">SL</div>
+                                <div class="user-info">
+                                    <h4>Sophia Laurent</h4>
+                                    <span>Product Manager, ApexDesign</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="testimonial-card glass-panel">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="testimonial-text">"We saw a noticeable jump in user engagement after adopting Chrono's design framework. The attention to spacing, colors, and microscopic transitions is top tier."</p>
+                            <div class="user-meta">
+                                <div class="avatar-fallback" style="background: linear-gradient(135deg, #22D3EE, #38BDF8);">JK</div>
+                                <div class="user-info">
+                                    <h4>Jason Kincaid</h4>
+                                    <span>Lead Architect, QuantOS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Navigation Controls -->
+                    <div class="slider-controls">
+                        <button class="slider-btn prev" id="slider-prev" aria-label="Previous Testimonial">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="slider-dots" id="slider-dots">
+                            <!-- Dynamically controlled active dots -->
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <button class="slider-btn next" id="slider-next" aria-label="Next Testimonial">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container grid grid-2">
+                <!-- Info block -->
+                <div class="contact-info reveal">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2>Ready to get started?</h2>
+                    <p>Have an inquiry or want to integrate Chrono with your current workspace stack? Fill out the contact form, and our tech support representatives will reach out in under 24 hours.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="info-text">
+                                <span>Email Us</span>
+                                <p>support@chronolanding.io</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="info-text">
+                                <span>Headquarters</span>
+                                <p>San Francisco, Tech District, Suite 104</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="info-text">
+                                <span>Direct Support</span>
+                                <p>+1 (800) 555-CHRONO</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form block -->
+                <div class="contact-card-container reveal" style="transition-delay: 0.2s;">
+                    <div class="contact-form-card glass-panel">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-user"></i>
+                                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <span class="error-msg" id="name-error">Please enter your full name.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope"></i>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-comment-dots"></i>
+                                    <input type="text" id="subject" name="subject" placeholder="Interpreting Internship Task 1" required>
+                                </div>
+                                <span class="error-msg" id="subject-error">Please specify a subject.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Hi Chrono Team, I would like to know..." required></textarea>
+                                <span class="error-msg" id="message-error">Your message must be at least 15 characters long.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <!-- Form Submission Success Overlay -->
+                        <div class="form-success" id="form-success">
+                            <div class="success-icon">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <h3>Message Sent Successfully!</h3>
+                            <p>Thank you for reaching out. A Chrono representative will contact you shortly.</p>
+                            <button type="button" class="btn btn-secondary" id="success-close-btn">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-hourglass-half"></i>
+                    </div>
+                    <span>Chrono<span>Landing</span></span>
+                </a>
+                <p>Creating highly responsive, glassmorphic environments designed to enhance operational agility and SaaS performance metric visibility.</p>
+                
+                <div class="social-icons">
+                    <a href="#" aria-label="Follow Chrono on LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="Follow Chrono on Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Follow Chrono on GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="Follow Chrono on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Sitemap Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About Chrono</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#testimonials">Client Stories</a></li>
+                    <li><a href="#contact">Contact Hub</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-legal">
+                <h4>Legal & Task Info</h4>
+                <p class="task-info"><strong>Course:</strong> SkillCraft Internship</p>
+                <p class="task-info"><strong>Assignment:</strong> Interactive Landing Page</p>
+                <p class="task-info"><strong>Platform:</strong> Web Frontend Engine</p>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Chrono Landing. SkillCraft Internship Task 1 assignment. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
